@@ -1,6 +1,6 @@
 # BrighterSide
 
-## "Always Look at the Brighter Side"
+## "Always Look at the BrighterSide"
 Pressure and negativity can oftentimes cause us to overlook the positives events in our lives. I know I struggle with this a lot, so I'm building a tool that can help track and remind myself of all the good that has and continues to happen in life. Hope this can be of use to some of you all as well :]
 
 ## Documentation
