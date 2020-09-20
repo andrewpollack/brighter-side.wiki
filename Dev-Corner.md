@@ -4,5 +4,5 @@ This section goes into the technical implementations behind BrighterSide. We wil
 ## [MERN Stack Overview](https://github.com/andrewpollack/brighter-side/wiki/MERN-Stack-Overview)
 Basics of the MERN stack and why it's being used for BrighterSide.
 
-## [Development Tools]
+## [Onboarding and Development Tools](https://github.com/andrewpollack/brighter-side/wiki/Onboarding-and-Development-Tools)
 Getting setup for developing on BrighterSide.
