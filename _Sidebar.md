@@ -1,7 +1,7 @@
 #### [Home](https://github.com/andrewpollack/brighter-side/wiki)
 #### [User Guide](https://github.com/andrewpollack/brighter-side/wiki/User-Guide)
 #### [Dev Corner](https://github.com/andrewpollack/brighter-side/wiki/Dev-Corner)
-   * [MERN](https://github.com/andrewpollack/brighter-side/wiki/MERN-Stack-Overview)
+   * [MERN Stack Overview](https://github.com/andrewpollack/brighter-side/wiki/MERN-Stack-Overview)
    * [Onboarding and Development Tools](https://github.com/andrewpollack/brighter-side/wiki/Onboarding-and-Development-Tools)
 #### [Design Space](https://github.com/andrewpollack/brighter-side/wiki/Design-Space)
    * [Frontend](https://github.com/andrewpollack/brighter-side/wiki/Frontend-Design)
