@@ -1,0 +1,17 @@
+# Onboarding and Development Tools
+Here are the tools and technologies we used for development. Each page will explain how to get setup for BrighterSide development.
+
+## [Git]
+Our choice platform for codebase version control and development.
+
+## [React]
+Frontend Development: web application framework of choice.
+
+## [MongoDB Atlas]
+Backend Development: cloud platform that allows for easy connection and query over a NoSQL database.
+
+## [Postman]
+Backend Development: allows for testing API calls for backend development.
+
+## [AWS EC2]
+Backend Development: used for deploying servers, allowing backend service connections from any device.
