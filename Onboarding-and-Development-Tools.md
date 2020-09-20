@@ -1,7 +1,7 @@
 # Onboarding and Development Tools
 Here are the tools and technologies we used for development. Each page will explain how to get setup for BrighterSide development.
 
-## [Git]
+## [Git](https://github.com/andrewpollack/brighter-side/wiki/Git)
 Our choice platform for codebase version control and development.
 
 ## [React]
