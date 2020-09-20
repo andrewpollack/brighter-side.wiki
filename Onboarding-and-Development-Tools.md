@@ -4,7 +4,7 @@ Here are the tools and technologies we used for development. Each page will expl
 ## [Git](https://github.com/andrewpollack/brighter-side/wiki/Git)
 Our choice platform for codebase version control and development.
 
-## [React]
+## [React](https://github.com/andrewpollack/brighter-side/wiki/React)
 Frontend Development: web application framework of choice.
 
 ## [MongoDB Atlas]
